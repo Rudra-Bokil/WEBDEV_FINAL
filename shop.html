@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Order Online | Business Name</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand-mark" href="index.html" aria-label="Business Name home">
+            <img src="./assets/logo.png" alt="Business Name Logo">
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#specials">Catalogue</a>
+            <a class="active" href="shop.html">Order Online</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="form-page shop-page">
+        <div class="form-intro">
+            <p class="eyebrow">A FEW QUICK DETAILS</p>
+            <h1>Shop Now</h1>
+            <p>
+                Tell us what you’re interested in. We’ll confirm availability
+                and get in touch to complete your order.
+            </p>
+            <div class="mini-benefit">
+                <span>01</span>
+
+                <div>
+                    <strong>Choose your items</strong>
+                    <small>Select up to three products.</small>
+                </div>
+            </div>
+            <div class="mini-benefit">
+                <span>02</span>
+
+                <div>
+                    <strong>Share your details</strong>
+                    <small>We’ll use these to contact you.</small>
+                </div>
+            </div>
+            <div class="mini-benefit">
+                <span>03</span>
+
+                <div>
+                    <strong>Confirm your order</strong>
+                    <small>We’ll follow up with next steps.</small>
+                </div>
+            </div>
+        </div>
+        <form class="form-card order-form" id="order-form">
+            <div class="customer-fields">
+                <div class="form-row">
+                    <label for="firstName">First name <em>*</em></label>
+                    <input
+                        id="firstName"
+                        name="firstName"
+                        required
+                        autocomplete="given-name"
+                        placeholder="Your first name"
+                    >
+                </div>
+                <div class="form-row">
+                    <label for="lastName">Last name <em>*</em></label>
+                    <input
+                        id="lastName"
+                        name="lastName"
+                        required
+                        autocomplete="family-name"
+                        placeholder="Your last name"
+                    >
+                </div>
+                <div class="form-row">
+                    <label for="email">Email <em>*</em></label>
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        required
+                        autocomplete="email"
+                        placeholder="you@example.com"
+                    >
+                </div>
+                <div class="form-row">
+                    <label for="date">Preferred date</label>
+                    <input
+                        id="date"
+                        name="date"
+                        type="date"
+                    >
+                </div>
+                <div class="form-row">
+                    <label for="address">Address <em>*</em></label>
+                    <textarea
+                        id="address"
+                        name="address"
+                        rows="3"
+                        required
+                        placeholder="Delivery address"
+                    ></textarea>
+                </div>
+            </div>
+            <div class="selection-fields">
+                <h2>Your selection</h2>
+                <p class="selection-hint">
+                    Choose up to three items.
+                </p>
+                <label class="select-card">
+                    <input type="checkbox"name="items"value="Signature Pick">
+                    <span class="check-box"></span>
+                    <span>
+                        <strong>Signature Pick</strong>
+                        <small>Our customer favourite</small>
+                    </span>
+                    <b>01</b>
+                </label>
+                <label class="select-card">
+                    <input type="checkbox"name="items"value="Everyday Essential>
+                    <span class="check-box"></span>
+                    <span>
+                        <strong>Everyday Essential</strong>
+                        <small>Made for every day</small>
+                    </span>
+                    <b>02</b>
+                </label>
+                <label class="select-card">
+                    <input type="checkbox"name="items"value="Special Edition">
+                    <span class="check-box"></span>
+                    <span>
+                        <strong>Special Edition</strong>
+                        <small>A limited-time favourite</small>
+                    </span>
+                    <b>03</b>
+                </label>
+                <div class="selection-summary" id="selection-summary">
+                    No items selected yet
+                </div>
+                <button class="button button-dark" type="submit">
+                    Submit Order <span>→</span>
+                </button>
+                <p class="form-feedback" aria-live="polite"></p>
+            </div>
+        </form>
+    </main>
+
+  <footer class="site-footer">
+    <a class="brand-mark" href="index.html" aria-label="Business Name home">
+            <img src="./assets/logo.png" alt="Business Name Logo">
+        </a>
+    <div>
+        <strong>Business Name</strong>
+        <p>Pune, India</p>
+    </div>
+    <div>
+        <strong>Contact</strong>
+        <p>800 770 7484<br>customer.care@bokils.in</p>
+    </div>
+    <div>
+        <strong>Explore</strong>
+        <p>
+            <a href="shop.html">Shop</a><br><a href="contact.html">Contact us</a>
+        </p>
+    </div>
+    <small>© <span id="year"></span> Business Name. All rights reserved.</small>
+
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
+```
